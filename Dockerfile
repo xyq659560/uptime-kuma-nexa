@@ -1,4 +1,4 @@
-FROM louislam/uptime-kuma:1
+FROM louislam/uptime-kuma:2
 ENV UPTIME_KUMA_PORT=3000
 EXPOSE 3000
 ENTRYPOINT []
